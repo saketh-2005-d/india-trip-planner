@@ -1,11 +1,7 @@
 {
-  "name": "india-trip-planner",
   "buildCommand": "echo 'Static site - no build process'",
   "outputDirectory": ".",
   "public": true,
-  "env": [],
-  "regions": ["iad1"],
-  "functions": {},
   "rewrites": [
     {
       "source": "/(.*)",
