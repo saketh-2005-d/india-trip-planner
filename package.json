@@ -1,0 +1,19 @@
+{
+  "name": "india-trip-planner",
+  "version": "1.0.0",
+  "description": "Explore India's best destinations and plan your trip within your budget",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": [
+    "travel",
+    "trip-planner",
+    "india",
+    "tourism",
+    "budget-travel"
+  ],
+  "author": "India Trip Planner",
+  "license": "MIT"
+}
